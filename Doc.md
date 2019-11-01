@@ -35,6 +35,7 @@ nvm cache clear
 
 ## pkg
 Package (un)installing and service administrating.
+
 | pkg SubCommand | Description                                             |
 |:---------------|:--------------------------------------------------------|
 | I              | automatically installs package(s) and dependencies      |
